@@ -166,10 +166,10 @@ type fiscalRegisterPrintZReportRequest struct {
 }
 
 type fiscalRegisterPrintReceipt struct {
-	Username      string `json:"userName"`
+	Username      string `json:"username"`
 	PrinterName   string `json:"printername,omitempty"`
 	ReceiptNumber int64  `json:"systemNumber"`
-	ShiftNumber   int64  `json:"shiftNumber"`
+	ShiftNumber   int64  `json:"ShiftNumber"`
 }
 
 func (p *FiscalRegisterPayment) ToRequest() *fiscalRegisterPaymentRequest {
