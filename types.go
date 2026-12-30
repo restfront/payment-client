@@ -166,7 +166,7 @@ type fiscalRegisterPrintZReportRequest struct {
 }
 
 type fiscalRegisterPrintReceipt struct {
-	Username      string `json:"username"`
+	Username      string `json:"userName"`
 	PrinterName   string `json:"printername,omitempty"`
 	ReceiptNumber int64  `json:"systemNumber"`
 	ShiftNumber   int64  `json:"ShiftNumber"`
